@@ -35,6 +35,7 @@ export const PALETTES: Record<string, Palette> = {
   badlands: dark('Badlands', { accent: '#ff9f4a', danger: '#ff5f56', success: '#9ad56b', warning: '#ffd166', pro: '#e07bd0' }, ['#140b06', '#1c110a', '#24160d', '#2c1b10', '#fbeee2', '#e3cdb8', '#c9ae95']),
   blackwall: dark('Blackwall', { accent: '#ff4f6d', danger: '#f04438', success: '#5fd39a', warning: '#f5b84a', pro: '#b9a3ff' }, ['#09090b', '#111113', '#18181b', '#1f1f23', '#f2f2f3', '#c7c7cc', '#a3a3ab']),
   jakarta: dark('Jakarta Rain', { accent: '#5ed8ca', danger: '#f27474', success: '#86de9a', warning: '#f5b45c', pro: '#ff9a4a' }, ['#0a1317', '#0f191e', '#142026', '#19272e', '#ebf3f1', '#c5d6d3', '#a4bbb8']),
+  genesis: dark('Genesis', { accent: '#d9dde2', danger: '#f06a6a', success: '#6fd69a', warning: '#e8b860', pro: '#b4a7ff' }, ['#060607', '#0d0d0f', '#141416', '#1b1b1e', '#f0f0f1', '#c8c8cb', '#a6a6aa']),
   corpo: {
     label: 'Corpo Plaza',
     only: 'light',

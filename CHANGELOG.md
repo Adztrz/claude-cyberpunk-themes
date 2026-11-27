@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.3.0] - 2026-11-28
+
+### Added
+
+- Genesis (`/neon genesis`): two hands in halftone dots reaching across the dark, a light wave running out from the spark between the fingertips, and grey instrument panels.
+
 ## [1.2.0] - 2026-11-28
 
 ### Added

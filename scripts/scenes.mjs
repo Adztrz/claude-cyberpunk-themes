@@ -6,6 +6,7 @@ import { ripperdocSvg } from '../plugins/cyberpunk-themes/hooks/ripperdoc.ts'
 import { badlandsSvg } from '../plugins/cyberpunk-themes/hooks/badlands.ts'
 import { blackwallSvg } from '../plugins/cyberpunk-themes/hooks/blackwall.ts'
 import { jakartaRainSvg } from '../plugins/cyberpunk-themes/hooks/jakarta.ts'
+import { genesisSvg } from '../plugins/cyberpunk-themes/hooks/genesis.ts'
 import { corpoPlazaSvg } from '../plugins/cyberpunk-themes/hooks/corpo.ts'
 
 export const SCENES = [
@@ -16,5 +17,6 @@ export const SCENES = [
   { id: 'badlands', title: 'Badlands', colour: 'Orange', mode: 'dark', build: badlandsSvg },
   { id: 'blackwall', title: 'Blackwall', colour: 'Black', mode: 'dark', build: blackwallSvg },
   { id: 'jakarta', title: 'Jakarta Rain', colour: 'Orange', mode: 'dark', build: jakartaRainSvg },
+  { id: 'genesis', title: 'Genesis', colour: 'Black', mode: 'dark', build: genesisSvg },
   { id: 'corpo', title: 'Corpo Plaza', colour: 'White', mode: 'light', build: corpoPlazaSvg },
 ]

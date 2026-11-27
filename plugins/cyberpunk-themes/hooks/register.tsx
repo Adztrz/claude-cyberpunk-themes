@@ -12,6 +12,7 @@ import { badlandsSvg } from './badlands'
 import { blackwallSvg } from './blackwall'
 import { corpoPlazaSvg } from './corpo'
 import { deepNetSvg } from './deepnet'
+import { genesisSvg } from './genesis'
 import { jakartaRainSvg } from './jakarta'
 import { makeColors } from './make-colors.js'
 import { PALETTES } from './palettes'
@@ -34,6 +35,7 @@ const clinicColors = makeColors(PALETTES.clinic!)
 const badlandsColors = makeColors(PALETTES.badlands!)
 const blackwallColors = makeColors(PALETTES.blackwall!)
 const jakartaColors = makeColors(PALETTES.jakarta!)
+const genesisColors = makeColors(PALETTES.genesis!)
 const corpoColors = makeColors(PALETTES.corpo!)
 
 function look(id: string, title: string, blurb: string, colors: ReturnType<typeof makeColors>, scene: string, tint: string, opacity: number, svg: () => string, alt: string): Look {
@@ -64,6 +66,8 @@ const LOOKS: readonly Look[] = [
     'A black wall of code with red cracks and eyes, a red mask, a hooded runner and a drone'),
   look('jakarta', 'Jakarta Rain', 'Orange and teal: Jakarta after the rain; scooters stream past a warung.', jakartaColors, 'jakarta-rain', '#0b1519', 0.46, jakartaRainSvg,
     'A wet Jakarta street at night: shophouses, neon signs, an elevated toll road, scooters passing, two mascots at a warung tent'),
+  look('genesis', 'Genesis', 'Black and white: two halftone hands reach across the dark; a spark in the gap.', genesisColors, 'genesis', '#08080a', 0.5, genesisSvg,
+    'Two hands drawn in halftone dots reaching toward each other inside a thin circle, a small spark between the fingertips, grey instrument panels below'),
   look('corpo', 'Corpo Plaza', 'White, for light mode: a pristine plaza under a red hologram.', corpoColors, 'corpo-plaza', '#f6f5f9', 0.6, corpoPlazaSvg,
     'A white corporate plaza: glass towers, a red hologram emblem, a cherry tree, a corpo in a suit and a security bot'),
 ]
