@@ -12,6 +12,7 @@ import { badlandsSvg } from './badlands'
 import { blackwallSvg } from './blackwall'
 import { corpoPlazaSvg } from './corpo'
 import { deepNetSvg } from './deepnet'
+import { jakartaRainSvg } from './jakarta'
 import { makeColors } from './make-colors.js'
 import { PALETTES } from './palettes'
 import { ripperdocSvg } from './ripperdoc'
@@ -32,6 +33,7 @@ const netColors = makeColors(PALETTES.net!)
 const clinicColors = makeColors(PALETTES.clinic!)
 const badlandsColors = makeColors(PALETTES.badlands!)
 const blackwallColors = makeColors(PALETTES.blackwall!)
+const jakartaColors = makeColors(PALETTES.jakarta!)
 const corpoColors = makeColors(PALETTES.corpo!)
 
 function look(id: string, title: string, blurb: string, colors: ReturnType<typeof makeColors>, scene: string, tint: string, opacity: number, svg: () => string, alt: string): Look {
@@ -60,6 +62,8 @@ const LOOKS: readonly Look[] = [
     'An orange desert at dusk: a striped sun behind mesas, a motel sign, two mascots by a nomad car'),
   look('blackwall', 'Blackwall', 'Black: the edge of the Net; red eyes in the cracks.', blackwallColors, 'blackwall', '#08080a', 0.52, blackwallSvg,
     'A black wall of code with red cracks and eyes, a red mask, a hooded runner and a drone'),
+  look('jakarta', 'Jakarta Rain', 'Orange and teal: Jakarta after the rain; scooters stream past a warung.', jakartaColors, 'jakarta-rain', '#0b1519', 0.46, jakartaRainSvg,
+    'A wet Jakarta street at night: shophouses, neon signs, an elevated toll road, scooters passing, two mascots at a warung tent'),
   look('corpo', 'Corpo Plaza', 'White, for light mode: a pristine plaza under a red hologram.', corpoColors, 'corpo-plaza', '#f6f5f9', 0.6, corpoPlazaSvg,
     'A white corporate plaza: glass towers, a red hologram emblem, a cherry tree, a corpo in a suit and a security bot'),
 ]

@@ -15,6 +15,7 @@ const THEMES: [string, string, string][] = [
   ['clinic', 'Ripperdoc', 'ripperdoc'],
   ['badlands', 'Badlands', 'badlands'],
   ['blackwall', 'Blackwall', 'blackwall'],
+  ['jakarta', 'Jakarta Rain', 'jakarta-rain'],
   ['corpo', 'Corpo Plaza', 'corpo-plaza'],
 ]
 
@@ -61,7 +62,7 @@ test('/neon on its own lists all seven plus off and motion, and a typo lists the
   const list = await neon($)
   expect(list.startsWith('Themes:')).toBe(true)
   for (const [id, title] of THEMES) expect(list.includes(`/neon ${id}`) && list.includes(title)).toBe(true)
-  expect(list.split('\n').filter(line => line.startsWith('  /neon ')).length).toBe(9)
+  expect(list.split('\n').filter(line => line.startsWith('  /neon ')).length).toBe(10)
   expect(list.includes('/neon motion off')).toBe(true)
   expect((await neon($, 'alleyy')).startsWith('No theme named "alleyy". Themes:')).toBe(true)
 })

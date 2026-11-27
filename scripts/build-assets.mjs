@@ -19,6 +19,7 @@ const EXAMPLES = {
   alley: ['Clean up the payment retry logic.', ['Retries now go through one backoff helper.', 'Three call sites share it; tests updated.'], "retry(charge, { attempts: 5, backoff: 'expo' })"],
   net: ['Why is the orders API slow?', ['An N+1 query in /orders. One join brings', 'p95 from 840 ms down to 90 ms.'], 'SELECT * FROM orders JOIN items USING (order_id)'],
   clinic: ['Add validation to the checkout form.', ['Every field now goes through one schema.', '14 new tests cover the edge cases.'], 'const Order = z.object({ qty: z.number().int() })'],
+  jakarta: ['Why is the bike booking page slow?', ['The map loads every driver at once.', 'Paging it by area cuts load time to 0.4 s.'], 'npm run profile -- --route /booking'],
   badlands: ['Draft the release notes for v2.4.', ['Drafted from 37 merged pull requests,', 'grouped by area, breaking changes first.'], 'git log v2.3..HEAD --merges --oneline'],
   blackwall: ['Audit the auth middleware.', ['One finding: tokens were never checked', 'for expiry. Fixed, with a regression test.'], 'if (claims.exp < now()) throw new Unauthorized()'],
   corpo: ['Make the dashboard accessible.', ['Contrast and focus order fixed, and every', 'chart now has a text summary.'], '<Chart aria-describedby="sales-summary" />'],
@@ -26,7 +27,7 @@ const EXAMPLES = {
 
 const GLASS = {
   rooftop: ['#110d24', 0.62], alley: ['#08180f', 0.64], net: ['#08102a', 0.62], clinic: ['#081613', 0.64],
-  badlands: ['#160c07', 0.62], blackwall: ['#08080a', 0.66], corpo: ['#f6f5f9', 0.74],
+  badlands: ['#160c07', 0.62], jakarta: ['#0b1519', 0.62], blackwall: ['#08080a', 0.66], corpo: ['#f6f5f9', 0.74],
 }
 
 for (const scene of SCENES) writeFileSync(new URL(`themes/${scene.id}.svg`, out), scene.build())

@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-11-28
+
+### Added
+
+- Jakarta Rain (`/neon jakarta`): a wet Jakarta street at night in orange and teal, with scooters passing, an elevated toll road and the mascots at a warung tent.
+
 ## [1.1.0] - 2026-11-15
 
 ### Added
